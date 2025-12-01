@@ -39,7 +39,7 @@ const OneToOneChat: React.FC<OneToOneChatProps> = ({ user }) => {
         }
 
         // Optional: Pre-fetch recent messages or perform any setup
-        console.log(`Initializing chat with ${user.getName() || user.getUid()}`);
+        console.log(`Initializing chat with ${user?.getName() || user?.getUid() || 'Unknown User'}`);
         
         // Simulate brief loading for smooth transition
         setTimeout(() => {
